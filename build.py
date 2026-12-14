@@ -253,10 +253,8 @@ def contact_form(audience, service_name=None):
 <h2 id="kontakt-rubrik" class="h-lg">{heading}</h2>
 <p>Eller <a class="call-link" href="{SITE['phone_href']}">ring oss direkt</a></p>
 <p>{lead}</p>
-<form class="contact-form" action="https://formsubmit.co/{SITE['email']}" method="POST" data-endpoint="{SITE['form_endpoint']}">
+<form class="contact-form" action="{SITE['form_endpoint']}" method="POST" data-endpoint="{SITE['form_endpoint']}">
 <input type="hidden" name="_subject" value="{e(subject)}">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 {service_field}
 <div class="form-grid">

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python3 build.py",
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/hem", "destination": "/", "permanent": true },
+    { "source": "/wp-content/uploads/2022/12/Ikon_logotyp_gradien.png", "destination": "/assets/img/sane-service-logotyp.png", "permanent": true },
+    { "source": "/wp-content/uploads/2022/12/Ikon_logotyp_gradien-1.png", "destination": "/assets/img/sane-service-logotyp.png", "permanent": true },
+    { "source": "/wp-content/uploads/2022/12/benjamin-child-0sT9YhNgSEs-unsplash.jpg", "destination": "/assets/img/kontorsstadning-helsingborg.jpg", "permanent": true },
+    { "source": "/wp-content/uploads/2023/01/2-2.jpg", "destination": "/assets/img/golvvard-polering-helsingborg.jpg", "permanent": true },
+    { "source": "/wp-content/uploads/2023/01/Trapphus.jpg", "destination": "/assets/img/trappstadning-trapphus-helsingborg.jpg", "permanent": true },
+    { "source": "/wp-content/uploads/2023/01/trapphusmalning.jpg", "destination": "/assets/img/trappstadning-trappa.jpg", "permanent": true }
+  ]
+}

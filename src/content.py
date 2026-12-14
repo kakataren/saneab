@@ -16,7 +16,7 @@ SITE = {
     "org_nr": "559210-1652",
     "allabolag": "https://www.allabolag.se/5592101652/sane-fastighets-service-aktiebolag",
     "founded": "2016",
-    "form_endpoint": "https://formsubmit.co/ajax/info@saneserviceab.se",
+    "form_endpoint": "/api/kontakt",
 }
 
 GARANTI_RUT = (

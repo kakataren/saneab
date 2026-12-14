@@ -109,7 +109,7 @@
       })
         .then(function (res) { return res.json().then(function (json) { return { ok: res.ok, json: json }; }); })
         .then(function (r) {
-          if (!r.ok || String(r.json.success) !== 'true') throw new Error(r.json.message || 'Fel');
+          if (!r.ok || !r.json.ok) throw new Error(r.json.message || 'Fel');
           form.reset();
           status.classList.add('ok');
           status.textContent = 'Tack! Vi kontaktar dig inom 24 timmar.';
